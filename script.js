@@ -82,7 +82,7 @@ function startTimer() {
       if (!onBreak && rest) {
         onBreak = true;
         setTimer(rest);
-        startTimer();   // the break starts automatically
+        startTimer(parseInt(pause.value));   // the break starts automatically
       } else {
         onBreak = false;
         t.textContent = "Time's up!";
