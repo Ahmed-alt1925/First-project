@@ -68,3 +68,6 @@ transition: transform 0.1s, background 0.1s;
 }#reset:hover {
     background: rgb(219, 88, 236);
 }
+#progress{
+    border-radius: 50;
+}
