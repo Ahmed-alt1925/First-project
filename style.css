@@ -1,0 +1,70 @@
+body{
+    /* background-color: color-mix(in hsl shorter hue, rgb(1, 58, 145) 50%, rgb(250, 0, 250) 50%); */
+    background : linear-gradient(to left, rgb(1, 58, 145), rgb(250,0 ,250));
+}
+
+h1{
+    text-align: center;
+    color: rgb(201, 173, 226);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.timer-info{
+    font-size: medium;
+    border-color: aliceblue;
+    text-align: center;
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#timer{
+/* From https://css.glass */
+background: rgba(255, 255, 255, 0.32);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.44);
+}
+#pause{
+    background: rgba(255, 255, 255, 0.32);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.44);
+}
+
+
+#start{
+    background: rgba(255, 255, 255, 0.32);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.44);
+transition: transform 0.1s, background 0.1s;
+}
+#start:hover {
+    background: rgb(219, 88, 236);
+
+}
+#timerr{
+    text-align: center;
+    zoom: 1.5 ;
+}
+#start :active {
+  transform: scale(0.9);
+}
+#reset{
+        background: rgba(255, 255, 255, 0.32);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.44);
+transition: transform 0.1s, background 0.1s;
+}
+#reset  :active{
+    transform: scale(0.9);
+}#reset:hover {
+    background: rgb(219, 88, 236);
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <H1>Get your work done !</H1>
+
+    </header>
+    <main>
+        <div class="timer-info">
+            <label for="timer">choose the time : </label>
+            <select name="timer" id="timer">
+                <option value="">choose how much time</option>
+                <option value="30">30 minutes</option>
+                <option value="45">45 minutes</option>
+                <option value="60">60 minutes</option>
+            </select>
+            <br><br>
+            <label for="pause" id="">Rest time : </label>
+            <select name="pause" id="pause">
+                <option value="">choose how much time</option>
+                <option value="5p">5 minutes</option>
+                <option value="10p">10 minutes</option>
+                <option value="15p">15 minutes</option>
+            </select>
+        </div>
+        <br><br><br></br>
+        <div id="timerr">
+            <progress value="1" id="progress"></progress>
+            <h3 id="t"></h3>
+            <button id="start" onclick="startTimer()" > start timer</button>
+            <button id="start" onclick="stopTimer()" > finish timer</button> <br><br>
+            <button id="reset" onclick="reset()" > reset timer</button>
+            
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
